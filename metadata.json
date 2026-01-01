@@ -1,0 +1,8 @@
+
+{
+  "name": "TAMIL NADU BLOOD BANK - தமிழ்நாடு இரத்த வங்கி",
+  "description": "A specialized donor management system for Tamil Nadu, helping connect life-savers across districts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
